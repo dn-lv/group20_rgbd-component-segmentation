@@ -1,0 +1,31 @@
+{
+  "info": {
+    "description": "test image metadata; no annotations"
+  },
+  "images": [
+    {
+      "id": 202310001,
+      "file_name": "rgb/test/0202310_v000.png",
+      "depth_file_name": "depth/test/0202310_v000.png",
+      "height": 1024,
+      "width": 1024,
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    {
+      "id": 202310002,
+      "file_name": "rgb/test/0202310_v001.png",
+      "depth_file_name": "depth/test/0202310_v001.png",
+      "height": 1024,
+      "width": 1024,
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "component"
+    }
+  ]
+}

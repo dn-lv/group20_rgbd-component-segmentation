@@ -1,0 +1,26 @@
+{
+  "python": "3.10.22",
+  "packages": {
+    "torch": "2.1.0",
+    "torchvision": "0.16.0",
+    "mmcv": "2.1.0",
+    "mmengine": "0.10.7",
+    "mmdet": "3.3.0",
+    "numpy": "1.26.4",
+    "opencv-python": "4.9.0.80",
+    "Pillow": "12.3.0",
+    "pycocotools": "2.0.11",
+    "matplotlib": "3.8.4",
+    "scipy": "1.15.3",
+    "setuptools": "69.5.1"
+  },
+  "torch_runtime": "CUDA12.1; no driver changes required by package",
+  "recorded_gpu": "NVIDIA GeForce RTX4090",
+  "original_environment_recorded_gpu": 1,
+  "package_default_physical_gpu": 0,
+  "runtime_versions": {
+    "torch": "2.1.0+cu121",
+    "torchvision": "0.16.0+cu121",
+    "torch_cuda": "12.1"
+  }
+}
