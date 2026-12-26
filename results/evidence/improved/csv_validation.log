@@ -1,0 +1,7 @@
+Purpose: Decode every RLE and verify image coverage, class, score, size and max100 instances.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python -u /data/lvdn/segmentation/tools/validate_submission.py /data/lvdn/segmentation/outputs/mask2former_hires/submission.csv
+Start: 2026-11-05T15:30:50.034159
+PASS: 2112 images, 95387 instances, every RLE decoded
+
+Exit code: 0; elapsed seconds: 81.5
+Result/analysis: succeeded

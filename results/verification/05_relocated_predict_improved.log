@@ -1,0 +1,46 @@
+Purpose: Predict two packaged unlabeled test examples with relocated code and weights on physical GPU0.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python tools/run.py predict --model improved --gpu 0 --data-root /tmp/mask2former_release_relocation_20261105/examples --output /data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved.csv --work-dir /data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved
+Started: 2026-11-05T19:51:25.201564
+Purpose: Export original-resolution compressed RLE masks for the supplied test metadata.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python tools/run.py predict --model improved --gpu 0 --data-root /tmp/mask2former_release_relocation_20261105/examples --output /data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved.csv --work-dir /data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved
+Started at: 2026-11-05T19:51:25.293583+08:00
+Log: /data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved/command_20261105_195125_293343.log
+Physical GPU 0: NVIDIA GeForce RTX 4090; no allocator memory cap
+Model: improved; checkpoint: /tmp/mask2former_release_relocation_20261105/weights/improved_rgbd.pth; data root: /tmp/mask2former_release_relocation_20261105/examples
+/home/lvdn/miniconda3/envs/seq/lib/python3.10/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3526.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Loads checkpoint by local backend from path: /tmp/mask2former_release_relocation_20261105/weights/improved_rgbd.pth
+predict: 2/2 images, repetition 1/1
+{
+  "images": 2,
+  "repetitions": 1,
+  "instances": 37,
+  "measured_calls": 2,
+  "total_prediction_calls": 2,
+  "warmup_calls": 0,
+  "mean_inference_seconds": 0.47140734699496534,
+  "median_inference_seconds": 0.47140734699496534,
+  "inference_images_per_second": 2.121307625718188,
+  "end_to_end_seconds": 1.112873217993183,
+  "end_to_end_images_per_second": 1.7971499068029968,
+  "output": [
+    "/data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved.csv"
+  ],
+  "timing_scope": "RGB/depth image loading + preprocessing + FP32 model + postprocessing; excludes RLE/CSV",
+  "end_to_end_scope": "all measured export calls including loading, model, RLE, CSV writing and atomic rename; excludes model loading and benchmark warmup",
+  "device": "NVIDIA GeForce RTX 4090",
+  "physical_gpu": 0,
+  "parameters": 44651738,
+  "peak_allocated_gpu_bytes": 4921008128,
+  "action": "predict",
+  "model": "improved",
+  "checkpoint": "/tmp/mask2former_release_relocation_20261105/weights/improved_rgbd.pth",
+  "checkpoint_bytes": 189081832,
+  "metadata": "/tmp/mask2former_release_relocation_20261105/examples/test_images.json",
+  "partial": false,
+  "score_threshold": 0.05
+}
+Result: succeeded; elapsed=5.869s
+
+Exit: 0; elapsed_seconds: 6.516
+Result/analysis: PASS; command completed successfully.

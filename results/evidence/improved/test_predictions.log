@@ -1,0 +1,130 @@
+Purpose: Predict2112test with val-selected model/resolution, original1024RLE, max100instances.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python -u /data/lvdn/segmentation/tools/predict.py /data/lvdn/segmentation/outputs/mask2former_hires/runs/20261105_095242_234092/inference_1792.py /data/lvdn/segmentation/configs/../work_dirs/mask2former_refine_smallaware_20261104_194647_753025/training/best_coco_segm_mAP_s_epoch_1.pth --gpu 2 --no-memory-limit --output /data/lvdn/segmentation/outputs/mask2former_hires/submission.csv
+Start: 2026-11-05T15:15:14.546031
+Loads checkpoint by local backend from path: /data/lvdn/segmentation/configs/../work_dirs/mask2former_refine_smallaware_20261104_194647_753025/training/best_coco_segm_mAP_s_epoch_1.pth
+/home/lvdn/miniconda3/envs/seq/lib/python3.10/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3526.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Predicted 20/2112 on physical GPU 2
+Predicted 40/2112 on physical GPU 2
+Predicted 60/2112 on physical GPU 2
+Predicted 80/2112 on physical GPU 2
+Predicted 100/2112 on physical GPU 2
+Predicted 120/2112 on physical GPU 2
+Predicted 140/2112 on physical GPU 2
+Predicted 160/2112 on physical GPU 2
+Predicted 180/2112 on physical GPU 2
+Predicted 200/2112 on physical GPU 2
+Predicted 220/2112 on physical GPU 2
+Predicted 240/2112 on physical GPU 2
+Predicted 260/2112 on physical GPU 2
+Predicted 280/2112 on physical GPU 2
+Predicted 300/2112 on physical GPU 2
+Predicted 320/2112 on physical GPU 2
+Predicted 340/2112 on physical GPU 2
+Predicted 360/2112 on physical GPU 2
+Predicted 380/2112 on physical GPU 2
+Predicted 400/2112 on physical GPU 2
+Predicted 420/2112 on physical GPU 2
+Predicted 440/2112 on physical GPU 2
+Predicted 460/2112 on physical GPU 2
+Predicted 480/2112 on physical GPU 2
+Predicted 500/2112 on physical GPU 2
+Predicted 520/2112 on physical GPU 2
+Predicted 540/2112 on physical GPU 2
+Predicted 560/2112 on physical GPU 2
+Predicted 580/2112 on physical GPU 2
+Predicted 600/2112 on physical GPU 2
+Predicted 620/2112 on physical GPU 2
+Predicted 640/2112 on physical GPU 2
+Predicted 660/2112 on physical GPU 2
+Predicted 680/2112 on physical GPU 2
+Predicted 700/2112 on physical GPU 2
+Predicted 720/2112 on physical GPU 2
+Predicted 740/2112 on physical GPU 2
+Predicted 760/2112 on physical GPU 2
+Predicted 780/2112 on physical GPU 2
+Predicted 800/2112 on physical GPU 2
+Predicted 820/2112 on physical GPU 2
+Predicted 840/2112 on physical GPU 2
+Predicted 860/2112 on physical GPU 2
+Predicted 880/2112 on physical GPU 2
+Predicted 900/2112 on physical GPU 2
+Predicted 920/2112 on physical GPU 2
+Predicted 940/2112 on physical GPU 2
+Predicted 960/2112 on physical GPU 2
+Predicted 980/2112 on physical GPU 2
+Predicted 1000/2112 on physical GPU 2
+Predicted 1020/2112 on physical GPU 2
+Predicted 1040/2112 on physical GPU 2
+Predicted 1060/2112 on physical GPU 2
+Predicted 1080/2112 on physical GPU 2
+Predicted 1100/2112 on physical GPU 2
+Predicted 1120/2112 on physical GPU 2
+Predicted 1140/2112 on physical GPU 2
+Predicted 1160/2112 on physical GPU 2
+Predicted 1180/2112 on physical GPU 2
+Predicted 1200/2112 on physical GPU 2
+Predicted 1220/2112 on physical GPU 2
+Predicted 1240/2112 on physical GPU 2
+Predicted 1260/2112 on physical GPU 2
+Predicted 1280/2112 on physical GPU 2
+Predicted 1300/2112 on physical GPU 2
+Predicted 1320/2112 on physical GPU 2
+Predicted 1340/2112 on physical GPU 2
+Predicted 1360/2112 on physical GPU 2
+Predicted 1380/2112 on physical GPU 2
+Predicted 1400/2112 on physical GPU 2
+Predicted 1420/2112 on physical GPU 2
+Predicted 1440/2112 on physical GPU 2
+Predicted 1460/2112 on physical GPU 2
+Predicted 1480/2112 on physical GPU 2
+Predicted 1500/2112 on physical GPU 2
+Predicted 1520/2112 on physical GPU 2
+Predicted 1540/2112 on physical GPU 2
+Predicted 1560/2112 on physical GPU 2
+Predicted 1580/2112 on physical GPU 2
+Predicted 1600/2112 on physical GPU 2
+Predicted 1620/2112 on physical GPU 2
+Predicted 1640/2112 on physical GPU 2
+Predicted 1660/2112 on physical GPU 2
+Predicted 1680/2112 on physical GPU 2
+Predicted 1700/2112 on physical GPU 2
+Predicted 1720/2112 on physical GPU 2
+Predicted 1740/2112 on physical GPU 2
+Predicted 1760/2112 on physical GPU 2
+Predicted 1780/2112 on physical GPU 2
+Predicted 1800/2112 on physical GPU 2
+Predicted 1820/2112 on physical GPU 2
+Predicted 1840/2112 on physical GPU 2
+Predicted 1860/2112 on physical GPU 2
+Predicted 1880/2112 on physical GPU 2
+Predicted 1900/2112 on physical GPU 2
+Predicted 1920/2112 on physical GPU 2
+Predicted 1940/2112 on physical GPU 2
+Predicted 1960/2112 on physical GPU 2
+Predicted 1980/2112 on physical GPU 2
+Predicted 2000/2112 on physical GPU 2
+Predicted 2020/2112 on physical GPU 2
+Predicted 2040/2112 on physical GPU 2
+Predicted 2060/2112 on physical GPU 2
+Predicted 2080/2112 on physical GPU 2
+Predicted 2100/2112 on physical GPU 2
+Predicted 2112/2112 on physical GPU 2
+{
+  "images": 2112,
+  "partial": false,
+  "physical_gpu": 2,
+  "device": "NVIDIA GeForce RTX 4090",
+  "parameters": 44651738,
+  "checkpoint_bytes": 189081832,
+  "mean_inference_seconds": 0.3017909188975615,
+  "end_to_end_seconds": 931.3456886979984,
+  "peak_allocated_gpu_bytes": 4921008128,
+  "timing_scope": "image loading + preprocessing + FP32 model + postprocessing; first 5 excluded when possible",
+  "config": "/data/lvdn/segmentation/outputs/mask2former_hires/runs/20261105_095242_234092/inference_1792.py",
+  "checkpoint": "/data/lvdn/segmentation/configs/../work_dirs/mask2former_refine_smallaware_20261104_194647_753025/training/best_coco_segm_mAP_s_epoch_1.pth",
+  "score_threshold": 0.05
+}
+
+Exit code: 0; elapsed seconds: 935.5
+Result/analysis: succeeded

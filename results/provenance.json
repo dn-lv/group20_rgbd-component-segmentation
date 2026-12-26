@@ -1,0 +1,388 @@
+{
+  "root": "/data/lvdn/segmentation",
+  "weight_roles": {
+    "baseline_init": "Converted RGB best checkpoint, initialization of the original four-channel six-epoch stage.",
+    "baseline_rgbd": "Original four-channel best checkpoint, epoch 6.",
+    "improved_init": "Geometry RGB-D best checkpoint, epoch 6, initialization of the final six-epoch refinement.",
+    "improved_rgbd": "Final small-aware refinement best checkpoint, epoch 1; later two-epoch training weights were not selected."
+  },
+  "dataset_usage": {
+    "train": 14432,
+    "val": 2584,
+    "test": 2112,
+    "gradients": "train only",
+    "test_usage": "unlabeled predictions only"
+  },
+  "copied_originals": {
+    "tools/__init__.py": {
+      "source": "submission_package_20261101/tools/__init__.py",
+      "bytes": 37,
+      "sha256": "7b4a9937f4bfd834b05750e4f081f87311aa3a62915180046fb91d8f16a48656"
+    },
+    "tools/compute_depth_stats.py": {
+      "source": "submission_package_20261101/tools/compute_depth_stats.py",
+      "bytes": 1787,
+      "sha256": "a9f084c909e10984777a5530d158cd040e1a28f48eb971068b6221809985020f"
+    },
+    "tools/run.py": {
+      "source": "submission_package_20261101/tools/run.py",
+      "bytes": 11135,
+      "sha256": "a10e4d64f59f388dba3049521ff0eeb43948a36ffa400d83790ca2e3e1cd2f30"
+    },
+    "tools/runtime.py": {
+      "source": "submission_package_20261101/tools/runtime.py",
+      "bytes": 17118,
+      "sha256": "6903105b711033c7da8c4986b55cfa528a4922d4366c184a5677f2f6d8754c1b"
+    },
+    "tools/validate_submission.py": {
+      "source": "submission_package_20261101/tools/validate_submission.py",
+      "bytes": 2268,
+      "sha256": "0f5f1ceb42f0436ae46c041a3a256b4e9e71760bdf2b8b5136005225d2716a28"
+    },
+    "tools/verify_package.py": {
+      "source": "submission_package_20261101/tools/verify_package.py",
+      "bytes": 5474,
+      "sha256": "bc61c65e7d41e89ffac4fbcdf74552f7d617ec33d2187f9c61cdb2b54fcd690e"
+    },
+    "demo/README.md": {
+      "source": "submission_package_20261101/demo/README.md",
+      "bytes": 3895,
+      "sha256": "451beadd15c1d50301eb04cc83ade449308e2e3dcf6ffb967d0759f2c2e919a6"
+    },
+    "demo/run_demo.py": {
+      "source": "submission_package_20261101/demo/run_demo.py",
+      "bytes": 10833,
+      "sha256": "9eea7d613d349d59e56cc86ae0f9d88436e8808b0302aaa331de802d94176da7"
+    },
+    "demo/visualize.py": {
+      "source": "submission_package_20261101/demo/visualize.py",
+      "bytes": 20519,
+      "sha256": "3ced633ce8f3fe70c0bce0ca6c776b49f245e2ef30eaf4c10f6f6e0bea2a72e9"
+    },
+    "examples/annotations/val.json": {
+      "source": "submission_package_20261101/examples/annotations/val.json",
+      "bytes": 443879,
+      "sha256": "b7260babe3a3a76485be96de1dde5937226384cb110bc457ea3e020d3a511c3c"
+    },
+    "examples/depth/test/0202310_v000.png": {
+      "source": "submission_package_20261101/examples/depth/test/0202310_v000.png",
+      "bytes": 76074,
+      "sha256": "ad7cc947431b0bdf8b5fbb6ed20a808000ad87732d090b746e54122f417ff843"
+    },
+    "examples/depth/test/0202310_v001.png": {
+      "source": "submission_package_20261101/examples/depth/test/0202310_v001.png",
+      "bytes": 48699,
+      "sha256": "5537c153fa23d266352376cd2d41e966ef44403da43a088955fec1f9cc7c7a64"
+    },
+    "examples/depth/val/0201961_v004.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201961_v004.png",
+      "bytes": 94035,
+      "sha256": "73495f33354fb8fe8a8646ad5cd390634a5fd80facd88da2e5df390ad933a096"
+    },
+    "examples/depth/val/0201961_v005.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201961_v005.png",
+      "bytes": 88207,
+      "sha256": "aff52a3e9e4792eaba569c115a60549c51776507d70c2c9bba41b8d0cee0bd9f"
+    },
+    "examples/depth/val/0201961_v006.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201961_v006.png",
+      "bytes": 93232,
+      "sha256": "f735ac8b564d5dd29123c8d55709fa55438b845e412a79a701f7682c5c268fe3"
+    },
+    "examples/depth/val/0201961_v007.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201961_v007.png",
+      "bytes": 88349,
+      "sha256": "b9aef27e428c66ec280493769a700c24286fa11caa984caac01bd7f0875a1259"
+    },
+    "examples/depth/val/0201974_v001.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201974_v001.png",
+      "bytes": 79796,
+      "sha256": "0ece52d50db12850aadfc131904dcb480ac9e53cbdc63c4d0085707f58fe484f"
+    },
+    "examples/depth/val/0201977_v001.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201977_v001.png",
+      "bytes": 79144,
+      "sha256": "a5be13e6651144fefbe66daa5b6bf57f5814d227b96dc0dc36c19b3e6b2905f6"
+    },
+    "examples/depth/val/0201983_v001.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201983_v001.png",
+      "bytes": 79203,
+      "sha256": "3b4434a66916dd320cf16724465afeeec7bf52559f6772db205a41744d969405"
+    },
+    "examples/depth/val/0201985_v001.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201985_v001.png",
+      "bytes": 69447,
+      "sha256": "6d95541117901baf8eeb39c9bf02d3766e50b956e187f3b8f048b0c4e90925c7"
+    },
+    "examples/depth/val/0201987_v003.png": {
+      "source": "submission_package_20261101/examples/depth/val/0201987_v003.png",
+      "bytes": 88275,
+      "sha256": "49e59a63b9e82c6772ec8197668895b0506bc6b8ee8d816105cc289befc4185a"
+    },
+    "examples/depth/val/0202103_v000.png": {
+      "source": "submission_package_20261101/examples/depth/val/0202103_v000.png",
+      "bytes": 71211,
+      "sha256": "c3962734c7c13018e6cd321915b335f0c1636d17b688fff72b5f360524a6d03a"
+    },
+    "examples/depth/val/0202197_v007.png": {
+      "source": "submission_package_20261101/examples/depth/val/0202197_v007.png",
+      "bytes": 60701,
+      "sha256": "39116878b02e32145788f147d1ae675dd283c639e021601c6f2661d9b12de98d"
+    },
+    "examples/depth/val/0202206_v001.png": {
+      "source": "submission_package_20261101/examples/depth/val/0202206_v001.png",
+      "bytes": 103068,
+      "sha256": "ed57d289b97034463b2517c04de6c7fcde8659e5a39a83ce428c08d555dbc08f"
+    },
+    "examples/rgb/test/0202310_v000.png": {
+      "source": "submission_package_20261101/examples/rgb/test/0202310_v000.png",
+      "bytes": 946562,
+      "sha256": "7b43248dc54fe8daa9cbc55f8df9e8e2e255d5a8064fcf6419baf523c3787b9c"
+    },
+    "examples/rgb/test/0202310_v001.png": {
+      "source": "submission_package_20261101/examples/rgb/test/0202310_v001.png",
+      "bytes": 834664,
+      "sha256": "25b61bd83cb984d8594c8319460f1b7b791b616020956c628cf268b762b6b031"
+    },
+    "examples/rgb/val/0201961_v004.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201961_v004.png",
+      "bytes": 1151679,
+      "sha256": "5f2e28b8d7368a0966f317c07b87e51fa34b6d5927d70d032ecc0fd94db15ba3"
+    },
+    "examples/rgb/val/0201961_v005.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201961_v005.png",
+      "bytes": 1100512,
+      "sha256": "dfe73d6fa543040f01c581a3645f501bb56bd0984c6a10d158b62b760e795e55"
+    },
+    "examples/rgb/val/0201961_v006.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201961_v006.png",
+      "bytes": 1139626,
+      "sha256": "fa31ffa9c8444c14832ccb6bc3b129565a73c458ecf8186b04328a04192f7702"
+    },
+    "examples/rgb/val/0201961_v007.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201961_v007.png",
+      "bytes": 1095212,
+      "sha256": "fe882e950a680bc4ea03e888554043a172564190cbf8260e0a353ac53fb73c02"
+    },
+    "examples/rgb/val/0201974_v001.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201974_v001.png",
+      "bytes": 847003,
+      "sha256": "7db2f726e1a987d952e4370de1307ad7305912ca1c2371677de18a160f1ec545"
+    },
+    "examples/rgb/val/0201977_v001.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201977_v001.png",
+      "bytes": 845570,
+      "sha256": "18c25be533f1fbfdc1cf025339374f95bc4e4a84e68cf9fee71afcec73cad7b1"
+    },
+    "examples/rgb/val/0201983_v001.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201983_v001.png",
+      "bytes": 844787,
+      "sha256": "b5bfd5c86a7943ede6eacb436956a16302236d545cc8bdef6c56f521c14350b1"
+    },
+    "examples/rgb/val/0201985_v001.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201985_v001.png",
+      "bytes": 819324,
+      "sha256": "4e5a3fa360ca9420dd6322ba230a2ed2aa5dcf8781f94f072220fc34573b4ac1"
+    },
+    "examples/rgb/val/0201987_v003.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0201987_v003.png",
+      "bytes": 919348,
+      "sha256": "85ead6759106c90bbbabc62f0fd600d0d4de6592664cb78b501818b9a2117dd5"
+    },
+    "examples/rgb/val/0202103_v000.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0202103_v000.png",
+      "bytes": 890934,
+      "sha256": "9611bdd29ce2fa651c28717b15dae936db9b0a58906a8b69bf3cdce465b518a4"
+    },
+    "examples/rgb/val/0202197_v007.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0202197_v007.png",
+      "bytes": 953661,
+      "sha256": "49a8281a0383ee01fa7da4b5bebc4e7972848fdaea61bc189eb72d1b6804b867"
+    },
+    "examples/rgb/val/0202206_v001.png": {
+      "source": "submission_package_20261101/examples/rgb/val/0202206_v001.png",
+      "bytes": 917370,
+      "sha256": "3b2b561fee18cb08b096ed0a1158bed27832e8799b02982d4b2399299b7f4c72"
+    },
+    "examples/selection.json": {
+      "source": "submission_package_20261101/examples/selection.json",
+      "bytes": 4112,
+      "sha256": "95769a0901cbc5f12b92d577589957d9d2acce33a0076495b2596da4fad2f674"
+    },
+    "examples/test_images.json": {
+      "source": "submission_package_20261101/examples/test_images.json",
+      "bytes": 658,
+      "sha256": "2f76884f7c501574ad2407f1944e0eab4065ac8f671a20c91e07529c8f9de433"
+    },
+    "assets/depth_stats.json": {
+      "source": "submission_package_20261101/assets/depth_stats.json",
+      "bytes": 2293,
+      "sha256": "e1f1072a59192fa1f6c835cd49bd5af1c7eb00f7c57036202a59b07c0c541490"
+    },
+    "assets/full_test_images.json": {
+      "source": "submission_package_20261101/assets/full_test_images.json",
+      "bytes": 534518,
+      "sha256": "be6ccdb633c11b4bce61b470cae3b8d75072d692f4888653452e00256e388aff"
+    },
+    "assets/project_requirements.pdf": {
+      "source": "submission_package_20261101/assets/project_requirements.pdf",
+      "bytes": 140108,
+      "sha256": "d33b3786a51712d860c390e45f58541df9b75c61ec4a473933fd3d561f4e237b"
+    },
+    "environment/INSTALL.md": {
+      "source": "submission_package_20261101/environment/INSTALL.md",
+      "bytes": 2210,
+      "sha256": "197642ad6b4dfa8a0c396f8563ce7048d5d9b7df499e4d4837473ea1568d52f9"
+    },
+    "environment/pip_freeze.txt": {
+      "source": "submission_package_20261101/environment/pip_freeze.txt",
+      "bytes": 1310,
+      "sha256": "2a4e20bf7266d2ef87cff3d9fa9a2f091190f24485a2056f3bc79ddf9628af1d"
+    },
+    "environment/versions.json": {
+      "source": "submission_package_20261101/environment/versions.json",
+      "bytes": 610,
+      "sha256": "3ea77046cbd9a69258077bfa6183a20274f9277c9fb87d910f00f5e73dd0d660"
+    },
+    "requirements.txt": {
+      "source": "submission_package_20261101/requirements.txt",
+      "bytes": 278,
+      "sha256": "08a7f5830d4ae444c366efb0f4ad24d618c86af1f1e3d169fba55f443284ba66"
+    },
+    "scripts/train_nohup.py": {
+      "source": "submission_package_20261101/scripts/train_nohup.py",
+      "bytes": 6411,
+      "sha256": "571efbc993f5dffa66467111ca940f974dee69f983e97bca48a06329caedfc4b"
+    },
+    "rgbd/__init__.py": {
+      "source": "rgbd/__init__.py",
+      "bytes": 137,
+      "sha256": "782a99a621560a4b47352b0c75832133985218499f28920424356f2515b78efe"
+    },
+    "rgbd/data.py": {
+      "source": "rgbd/data.py",
+      "bytes": 3538,
+      "sha256": "95a56bee1d9177ed5618d2ed0141d4ec22ce5897a02892a2a02d0938b706acad"
+    },
+    "rgbd/geometry_data.py": {
+      "source": "rgbd/geometry_data.py",
+      "bytes": 3525,
+      "sha256": "fe033f58df91b1b80524da56a53f4d71217365f1973ec03b08e173b0f5af45fa"
+    },
+    "rgbd/gated_backbone.py": {
+      "source": "rgbd/gated_backbone.py",
+      "bytes": 7942,
+      "sha256": "e8edae29dfa0cf608f33ad21049af613e39835685b2be129e8a3e9b9e6be30db"
+    },
+    "rgbd/geometry_hooks.py": {
+      "source": "rgbd/geometry_hooks.py",
+      "bytes": 2298,
+      "sha256": "46f943a52df3a9013505bec46d04afde64ab675bc5cc67bc5e48b29bd6021609"
+    },
+    "rgbd/quality_fusion.py": {
+      "source": "rgbd/quality_fusion.py",
+      "bytes": 3267,
+      "sha256": "5a6a53d82fe2ec97c64de19220d5ea0ee43ebcf38d7f482ff236c9c43e1fd439"
+    },
+    "small_target/__init__.py": {
+      "source": "small_target/__init__.py",
+      "bytes": 1613,
+      "sha256": "125775a772f0db19b4362fc706641bb2df8fe078933c9caf04ea769e0e31d905"
+    },
+    "small_target/fullscene.py": {
+      "source": "small_target/fullscene.py",
+      "bytes": 1157,
+      "sha256": "7dce2d74b6645903d0798e312cf2baf43cfb4d87989d51e645763d683dc52a31"
+    },
+    "small_target/point_head.py": {
+      "source": "small_target/point_head.py",
+      "bytes": 8908,
+      "sha256": "f12fd7f157b82be8e2b0bab29d9d58f5c07f1efc2ac082d6d62182eb65c633bc"
+    },
+    "weights/baseline_init.pth": {
+      "source": "submission_package_20261101/weights/baseline_init.pth",
+      "bytes": 176483034,
+      "sha256": "0115256371b9dd2dfc26b2dca1604d95af3b48577fce6871d7b48b3e79120b11"
+    },
+    "weights/baseline_rgbd.pth": {
+      "source": "work_dirs/mask2former_rgbd_20261030_095531_871671/training/best_coco_segm_mAP_s_epoch_6.pth",
+      "bytes": 233466734,
+      "sha256": "7610f5d5ed9943aa830bd0c4c9907456ec3ffde0aff0498c456511ddc1d18801"
+    },
+    "weights/improved_init.pth": {
+      "source": "work_dirs/mask2former_geometry_rgbd_20261031_200715_889794/training/best_coco_segm_mAP_s_epoch_6.pth",
+      "bytes": 236079336,
+      "sha256": "ff31db249e7e4074fb39d2226c0b15b0562e9cae895ab141bfce78ae3cac8fa4"
+    },
+    "weights/improved_rgbd.pth": {
+      "source": "work_dirs/mask2former_refine_smallaware_20261104_194647_753025/training/best_coco_segm_mAP_s_epoch_1.pth",
+      "bytes": 189081832,
+      "sha256": "c58a15d6f8ee0a7a4da814ab76d843e0fd886061651e4e317c461c278776ae5a"
+    },
+    "predictions/baseline_rgbd.csv": {
+      "source": "submission_mask2former_rgbd.csv",
+      "bytes": 32493266,
+      "sha256": "532465efd8b8ad067f2a04d4ea5cd3f328863c1019cbc553ec85dd70d4cead25"
+    },
+    "predictions/submission.csv": {
+      "source": "outputs/mask2former_hires/submission.csv",
+      "bytes": 40192840,
+      "sha256": "e5ac8e499a22c6c426d755b782e8e3ea04e19b2935fa639378b71c5a84311149"
+    },
+    "results/evidence/baseline/training.log": {
+      "source": "outputs/mask2former_rgbd/runs/20261030_095531_871671/04_training.log",
+      "bytes": 3755333,
+      "sha256": "727c47582072daecdd8310a8250a5bbf3a3ba0574a946276d65bc3876e015cda"
+    },
+    "results/evidence/baseline/full_validation.log": {
+      "source": "outputs/mask2former_rgbd/runs/20261030_095531_871671/05_full_validation.log",
+      "bytes": 39564,
+      "sha256": "766ef55a7178151dde7d189494cb61a086690bba3a0529ee709f55bc4c80f7ef"
+    },
+    "results/evidence/baseline/test_predictions.log": {
+      "source": "outputs/mask2former_rgbd/runs/20261030_095531_871671/06_test_predictions.log",
+      "bytes": 5578,
+      "sha256": "0ac1ce2bb8b23b01353a7391123817206bb78d04a427e552a3a86c9327e3b621"
+    },
+    "results/evidence/baseline/csv_validation.log": {
+      "source": "outputs/mask2former_rgbd/runs/20261030_095531_871671/07_validate_submission.log",
+      "bytes": 344,
+      "sha256": "81ca070ad774e3d68de6f494e2155215e9cf650f7a66d1da8cbd0a9638dbccd2"
+    },
+    "results/evidence/improved/training.log": {
+      "source": "outputs/mask2former_refine/smallaware/runs/20261104_194647_753025/06_training.log",
+      "bytes": 4101547,
+      "sha256": "18006efc51dc8bd994fcac7c5383a49f71abace276f111143d3b6908c4ea1fbc"
+    },
+    "results/evidence/improved/selection_validation.log": {
+      "source": "outputs/mask2former_refine/smallaware/runs/20261104_194647_753025/07_native_validation.log",
+      "bytes": 41826,
+      "sha256": "12a4ff5e6d1887dd07b8d99aad83554a92bb5723908777edf133f0f87cc9c781"
+    },
+    "results/evidence/improved/full_validation.log": {
+      "source": "outputs/mask2former_hires/runs/20261105_095242_234092/08_validation_1792.log",
+      "bytes": 41869,
+      "sha256": "45b30253bfb13eb26b473ad242b70b14ec3887b102d2ba648c0d59599e571e47"
+    },
+    "results/evidence/improved/test_predictions.log": {
+      "source": "outputs/mask2former_hires/runs/20261105_095242_234092/09_test_predictions.log",
+      "bytes": 5820,
+      "sha256": "b32bab63eb7330cfa266f2831ac3cfeaac6235e9b9e0071f711e28f9d830e3d7"
+    },
+    "results/evidence/improved/csv_validation.log": {
+      "source": "outputs/mask2former_hires/runs/20261105_095242_234092/10_csv_validation.log",
+      "bytes": 418,
+      "sha256": "7f18704d9cde9d0b85d3a8d122b1c039d1b80bf5e1ec275129b702ec86319cd6"
+    },
+    "results/evidence/improved/original_training_config.py": {
+      "source": "outputs/mask2former_refine/smallaware/runs/20261104_194647_753025/resolved_config.py",
+      "bytes": 16329,
+      "sha256": "ccb7ab4540037350f9725b08b68cb300fffdb5fb15b60507cce9653d23c582a9"
+    },
+    "results/evidence/improved/original_inference_config.py": {
+      "source": "outputs/mask2former_hires/runs/20261105_095242_234092/inference_1792.py",
+      "bytes": 16322,
+      "sha256": "7e891df01a1d5ae85ca8126d1494d96cd662cbcfa5bb52624a494ea43a219b13"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "action": "train",
+  "model": "improved",
+  "dry_run": true,
+  "config": "/data/lvdn/segmentation/submission_package_final_20261105/results/verification/dryrun_improved/resolved_config.py",
+  "checkpoint": "/data/lvdn/segmentation/submission_package_final_20261105/weights/improved_init.pth",
+  "train_annotations": "/data/lvdn/segmentation/data-seq/annotations/train.json",
+  "val_annotations": "/data/lvdn/segmentation/data-seq/annotations/val.json",
+  "images": null
+}

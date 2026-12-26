@@ -1,0 +1,35 @@
+Purpose: regenerate project descriptions and the personal analysis document following the user editorial request.
+Scope: document text, personal analysis graphics/PDF, and release manifest.
+Preservation check: compare runtime code, configurations, weights, data assets, final predictions and public visualizations with their previous SHA256 entries.
+Started: 2026-11-05T20:11:32.918810
+Baseline files saved: 147
+Command: /home/lvdn/miniconda3/envs/seq/bin/python /tmp/finalize_document_revision_20261105.py
+{
+  "state": "complete",
+  "updated_at": "2026-11-05T20:15:59.870826",
+  "documents_checked": 10,
+  "pdf_text_check": "PASS",
+  "local_links": "PASS",
+  "unchanged_runtime_artifacts": 149,
+  "metric_values": "unchanged",
+  "manifest": "PASS",
+  "training_or_gpu_inference_started": false
+}
+Personal PDF pages: 6
+Manifest files: 192
+Result/analysis: PASS; edited documents and PDF verified, runtime artifacts and metrics unchanged, manifest refreshed.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python /tmp/finalize_document_revision_20261105.py
+{
+  "state": "complete",
+  "updated_at": "2026-11-05T20:52:59.235195",
+  "documents_checked": 10,
+  "pdf_text_check": "PASS",
+  "local_links": "PASS",
+  "unchanged_runtime_artifacts": 149,
+  "metric_values": "unchanged",
+  "manifest": "PASS",
+  "training_or_gpu_inference_started": false
+}
+Personal PDF pages: 18
+Manifest files: 223
+Result/analysis: PASS; edited documents and PDF verified, runtime artifacts and metrics unchanged, manifest refreshed.

@@ -1,0 +1,7 @@
+Purpose: Validate all 2112 copied CSV rows and every compressed RLE mask.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python tools/validate_submission.py predictions/baseline_rgbd.csv --metadata assets/full_test_images.json
+Started: 2026-11-05T19:48:29.152404
+PASS: 2112 images, 90979 instances, every RLE decoded
+
+Exit: 0; elapsed_seconds: 79.851
+Result/analysis: PASS; command completed successfully.

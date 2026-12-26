@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "images": 2,
+    "all_compressed_RLE_exact_match": true,
+    "max_absolute_score_error": 0.0
+  },
+  "improved": {
+    "images": 2,
+    "all_compressed_RLE_exact_match": true,
+    "max_absolute_score_error": 0.0
+  }
+}

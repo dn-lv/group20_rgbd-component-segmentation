@@ -1,0 +1,6 @@
+Purpose: Check every test image, class, score, instance count and compressed RLE.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python -u /data/lvdn/segmentation/tools/validate_submission.py submission_mask2former_rgbd.csv
+PASS: 2112 images, 90979 instances, every RLE decoded
+
+Exit code: 0; elapsed seconds: 78.5
+Result/analysis: step succeeded

@@ -1,0 +1,25 @@
+Purpose: identify external metadata used for reproducible full-data evaluation.
+Command: SHA256 stream of data-seq annotations/train.json, annotations/val.json, test_images.json
+Time: 2026-11-05T19:51:40.260228
+{
+  "algorithm": "sha256",
+  "files": {
+    "annotations/train.json": {
+      "bytes": 506809208,
+      "sha256": "9258ef8f8291705901b1d2b0dd571d27ed69b9626ec62256241c1e423952fcbb",
+      "expected_images": 14432
+    },
+    "annotations/val.json": {
+      "bytes": 85853529,
+      "sha256": "c628c5b337f6812087c88d4d886b27eb50416791473d3b8d440b29b894b4389f",
+      "expected_images": 2584
+    },
+    "test_images.json": {
+      "bytes": 534518,
+      "sha256": "be6ccdb633c11b4bce61b470cae3b8d75072d692f4888653452e00256e388aff",
+      "expected_images": 2112
+    }
+  },
+  "note": "Hashes of external full-data metadata; expected image counts from the project split specification."
+}
+Result/analysis: PASS; all three source metadata hashes recorded without modifying data.

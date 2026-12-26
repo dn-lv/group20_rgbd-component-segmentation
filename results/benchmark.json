@@ -1,0 +1,14 @@
+{
+  "images": 2112,
+  "partial": false,
+  "physical_gpu": 2,
+  "device": "NVIDIA GeForce RTX 4090",
+  "parameters": 44651738,
+  "checkpoint_bytes": 189081832,
+  "mean_inference_seconds": 0.3017909188975615,
+  "end_to_end_seconds": 931.3456886979984,
+  "peak_allocated_gpu_bytes": 4921008128,
+  "timing_scope": "image loading + preprocessing + FP32 model + postprocessing; first 5 excluded when possible",
+  "score_threshold": 0.05,
+  "note": "Historical full-test export measurement; not a controlled cross-model speed comparison."
+}

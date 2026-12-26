@@ -1,0 +1,93 @@
+Purpose: Regenerate paired baseline/final-improved predictions and annotated PNG gallery for 12 val examples; no training.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python demo/run_demo.py --gpu 0 --refresh
+Started: 2026-11-05T19:51:32.483319
+Physical GPU 0: NVIDIA GeForce RTX 4090; no allocator memory cap
+Loading baseline model; physical GPU 0, device cuda
+/home/lvdn/miniconda3/envs/seq/lib/python3.10/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3526.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Loads checkpoint by local backend from path: /data/lvdn/segmentation/submission_package_final_20261105/weights/baseline_rgbd.pth
+baseline: 1/12, image 201961005, 100 predictions at score >=0.05
+baseline: 2/12, image 201961006, 99 predictions at score >=0.05
+baseline: 3/12, image 201961007, 100 predictions at score >=0.05
+baseline: 4/12, image 201961008, 98 predictions at score >=0.05
+baseline: 5/12, image 201974002, 67 predictions at score >=0.05
+baseline: 6/12, image 201977002, 63 predictions at score >=0.05
+baseline: 7/12, image 201983002, 65 predictions at score >=0.05
+baseline: 8/12, image 201985002, 34 predictions at score >=0.05
+baseline: 9/12, image 201987004, 47 predictions at score >=0.05
+baseline: 10/12, image 202103001, 11 predictions at score >=0.05
+baseline: 11/12, image 202197008, 56 predictions at score >=0.05
+baseline: 12/12, image 202206002, 30 predictions at score >=0.05
+Loading improved model; physical GPU 0, device cuda
+Loads checkpoint by local backend from path: /data/lvdn/segmentation/submission_package_final_20261105/weights/improved_rgbd.pth
+improved: 1/12, image 201961005, 92 predictions at score >=0.05
+improved: 2/12, image 201961006, 94 predictions at score >=0.05
+improved: 3/12, image 201961007, 97 predictions at score >=0.05
+improved: 4/12, image 201961008, 94 predictions at score >=0.05
+improved: 5/12, image 201974002, 57 predictions at score >=0.05
+improved: 6/12, image 201977002, 58 predictions at score >=0.05
+improved: 7/12, image 201983002, 56 predictions at score >=0.05
+improved: 8/12, image 201985002, 35 predictions at score >=0.05
+improved: 9/12, image 201987004, 43 predictions at score >=0.05
+improved: 10/12, image 202103001, 12 predictions at score >=0.05
+improved: 11/12, image 202197008, 54 predictions at score >=0.05
+improved: 12/12, image 202206002, 14 predictions at score >=0.05
+RENDERED image 201961005
+RENDERED image 201961006
+RENDERED image 201961007
+RENDERED image 201961008
+RENDERED image 201974002
+RENDERED image 201977002
+RENDERED image 201983002
+RENDERED image 201985002
+RENDERED image 201987004
+RENDERED image 202103001
+RENDERED image 202197008
+RENDERED image 202206002
+{
+  "images": 12,
+  "images_with_gt": 12,
+  "sample_totals": {
+    "baseline": {
+      "tp": 623,
+      "fp": 62,
+      "fn": 63,
+      "small_hits": 195,
+      "gt": 686,
+      "small_gt": 239,
+      "precision": 0.9094890510948905,
+      "recall": 0.9081632653061225,
+      "small_recall": 0.8158995815899581
+    },
+    "improved": {
+      "tp": 642,
+      "fp": 20,
+      "fn": 44,
+      "small_hits": 224,
+      "gt": 686,
+      "small_gt": 239,
+      "precision": 0.9697885196374623,
+      "recall": 0.9358600583090378,
+      "small_recall": 0.9372384937238494
+    }
+  },
+  "paired": {
+    "gained": 49,
+    "lost": 30,
+    "small_gained": 32,
+    "small_lost": 3
+  },
+  "sampling": "Fixed packaged validation examples, including small-heavy and dense scenes; selected for demonstration, not an unbiased full-val estimate. No validation images are used for training; test has no GT.",
+  "score_threshold": 0.5,
+  "mask_iou_threshold": 0.5,
+  "matching": "Greedy by prediction score, one GT match per prediction and vice versa",
+  "caveat": "Selected examples and fixed-threshold matching are not COCO AP or an unbiased full-val estimate.",
+  "labels": {
+    "baseline": "Mask2Former RGB-D baseline",
+    "improved": "Mask2Former RGB-D improved"
+  }
+}
+Open: /data/lvdn/segmentation/submission_package_final_20261105/reports/visualizations/index.html
+
+Exit: 0; elapsed_seconds: 37.670
+Result/analysis: PASS; command completed successfully.

@@ -1,0 +1,30 @@
+{
+  "split": "val",
+  "images": 2584,
+  "primary_metric": "Mask AP_s@[0.50:0.95]",
+  "baseline": {
+    "mAP": 0.643,
+    "mAP_50": 0.866,
+    "mAP_75": 0.698,
+    "mAP_s": 0.324,
+    "mAP_m": 0.698,
+    "mAP_l": 0.701
+  },
+  "improved": {
+    "mAP": 0.823,
+    "mAP_50": 0.934,
+    "mAP_75": 0.863,
+    "mAP_s": 0.594,
+    "mAP_m": 0.845,
+    "mAP_l": 0.925
+  },
+  "delta": {
+    "mAP": 0.18,
+    "mAP_50": 0.068,
+    "mAP_75": 0.165,
+    "mAP_s": 0.27,
+    "mAP_m": 0.147,
+    "mAP_l": 0.224
+  },
+  "interpretation": "Complete baseline and improved pipeline results after multi-stage training; systematic module ablations and multi-seed significance studies have not been completed. The full gain cannot be attributed to a single architecture component. Validation is used for model selection; no independent test accuracy is reported."
+}

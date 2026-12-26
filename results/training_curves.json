@@ -1,0 +1,72 @@
+{
+  "improved_selection_curve": [
+    {
+      "epoch": 1,
+      "metrics": {
+        "mAP_s": 0.483,
+        "mAP": 0.777,
+        "mAP_50": 0.932,
+        "mAP_75": 0.833,
+        "mAP_m": 0.816,
+        "mAP_l": 0.875
+      }
+    },
+    {
+      "epoch": 2,
+      "metrics": {
+        "mAP_s": 0.476,
+        "mAP": 0.783,
+        "mAP_50": 0.931,
+        "mAP_75": 0.838,
+        "mAP_m": 0.818,
+        "mAP_l": 0.898
+      }
+    },
+    {
+      "epoch": 3,
+      "metrics": {
+        "mAP_s": 0.482,
+        "mAP": 0.78,
+        "mAP_50": 0.932,
+        "mAP_75": 0.835,
+        "mAP_m": 0.82,
+        "mAP_l": 0.876
+      }
+    },
+    {
+      "epoch": 4,
+      "metrics": {
+        "mAP_s": 0.48,
+        "mAP": 0.792,
+        "mAP_50": 0.936,
+        "mAP_75": 0.847,
+        "mAP_m": 0.824,
+        "mAP_l": 0.922
+      }
+    },
+    {
+      "epoch": 5,
+      "metrics": {
+        "mAP_s": 0.479,
+        "mAP": 0.781,
+        "mAP_50": 0.932,
+        "mAP_75": 0.834,
+        "mAP_m": 0.819,
+        "mAP_l": 0.881
+      }
+    },
+    {
+      "epoch": 6,
+      "metrics": {
+        "mAP_s": 0.48,
+        "mAP": 0.784,
+        "mAP_50": 0.933,
+        "mAP_75": 0.839,
+        "mAP_m": 0.821,
+        "mAP_l": 0.894
+      }
+    }
+  ],
+  "improved_best_epoch": 1,
+  "note": "Per-epoch checkpoint-selection evaluations; final recipe metrics are separately stored in metrics_comparison.json."
+}

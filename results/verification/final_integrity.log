@@ -1,0 +1,41 @@
+Purpose: finish the organized project with valid local links and exact content hashes.
+Command: check Markdown/HTML references; check requested summary constraints; build MANIFEST.json using tools.verify_package.eligible/digest; independently re-read all manifest entries and verify SHA256.
+{
+  "state": "complete",
+  "created_at": "2026-11-05T19:54:12.805962",
+  "manifest_files": 195,
+  "manifest_bytes": 946931621,
+  "local_links_checked": 227,
+  "broken_links": [],
+  "training_started": false,
+  "full_test_csv": {
+    "baseline_images": 2112,
+    "baseline_instances": 90979,
+    "improved_images": 2112,
+    "improved_instances": 95387,
+    "all_RLE_decode": "PASS"
+  },
+  "strict_CPU_loads": "PASS",
+  "relocation_and_prediction_identity": {
+    "baseline": {
+      "images": 2,
+      "all_compressed_RLE_exact_match": true,
+      "max_absolute_score_error": 0.0
+    },
+    "improved": {
+      "images": 2,
+      "all_compressed_RLE_exact_match": true,
+      "max_absolute_score_error": 0.0
+    }
+  },
+  "gallery": {
+    "val_examples": 12,
+    "png_cases": 53
+  },
+  "personal_pdf": {
+    "pages": 8,
+    "not_in_project_summary": true
+  },
+  "original_artifacts": "preserved"
+}
+Result/analysis: PASS; project assembly and verification complete.

@@ -1,0 +1,7 @@
+Purpose: Regenerate figures from the packaged full-val metrics and original training-selection curves.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python scripts/build_result_figures.py
+Started: 2026-11-05T19:52:39.871139
+Wrote public metric and training-selection figures. Selection curves use their training validation settings.
+
+Exit: 0; elapsed_seconds: 1.067
+Result/analysis: PASS; command completed successfully.

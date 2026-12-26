@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "completed": [
+    "01_files_weights_configs",
+    "02_dryrun_train_baseline",
+    "02_dryrun_train_improved",
+    "03_all_rle_baseline",
+    "03_all_rle_improved",
+    "04_relocated_cpu",
+    "05_relocated_predict_baseline",
+    "05_relocated_predict_improved",
+    "06_demo",
+    "07_example_evaluate",
+    "08_public_figures"
+  ],
+  "started_at": "2026-11-05T19:48:08.899321",
+  "training_started": false,
+  "stage": "complete",
+  "updated_at": "2026-11-05T19:52:41.105311",
+  "analysis": "CPU and relocated GPU0 checks passed; copied full CSV masks validated; demo regenerated. No training was started.",
+  "finished_at": "2026-11-05T19:52:41.105293"
+}

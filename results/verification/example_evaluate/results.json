@@ -1,0 +1,14 @@
+{
+  "action": "evaluate",
+  "model": "improved",
+  "checkpoint": "/data/lvdn/segmentation/submission_package_final_20261105/weights/improved_rgbd.pth",
+  "work_dir": "/data/lvdn/segmentation/submission_package_final_20261105/results/verification/example_evaluate",
+  "metrics": {
+    "coco/segm_mAP": 0.814,
+    "coco/segm_mAP_50": 0.938,
+    "coco/segm_mAP_75": 0.889,
+    "coco/segm_mAP_s": 0.767,
+    "coco/segm_mAP_m": 0.839,
+    "coco/segm_mAP_l": 1.0
+  }
+}

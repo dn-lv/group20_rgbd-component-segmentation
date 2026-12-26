@@ -1,0 +1,72 @@
+Purpose: Check examples, finite weights, standalone configs and strict CPU checkpoint loading.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python tools/verify_package.py --check-configs --load-models --skip-hashes
+Started: 2026-11-05T19:48:08.899903
+CPU selected; threads=2
+{
+  "checks": "passed",
+  "root": "/data/lvdn/segmentation/submission_package_final_20261105",
+  "data": {
+    "val_images": 12,
+    "val_instances": 686,
+    "test_images": 2,
+    "all_shapes": [
+      1024,
+      1024
+    ],
+    "checks": "passed"
+  },
+  "models": {
+    "baseline_rgbd.pth": {
+      "bytes": 233466734,
+      "checks": "passed"
+    },
+    "baseline_init.pth": {
+      "bytes": 176483034,
+      "checks": "passed"
+    },
+    "improved_rgbd.pth": {
+      "bytes": 189081832,
+      "checks": "passed"
+    },
+    "improved_init.pth": {
+      "bytes": 236079336,
+      "checks": "passed"
+    }
+  },
+  "configs": {
+    "baseline_rgbd": {
+      "checks": "passed",
+      "train": "annotations/train.json",
+      "validation": "annotations/val.json",
+      "epochs": 6,
+      "validation_interval": 2
+    },
+    "improved_train": {
+      "checks": "passed",
+      "train": "annotations/train.json",
+      "validation": "annotations/val.json",
+      "epochs": 6,
+      "validation_interval": 1
+    },
+    "improved_rgbd": {
+      "checks": "passed",
+      "train": "annotations/train.json",
+      "validation": "annotations/val.json",
+      "epochs": 6,
+      "validation_interval": 1
+    }
+  },
+  "strict_loads": {
+    "baseline": {
+      "checks": "passed",
+      "parameters": 44006210
+    },
+    "improved": {
+      "checks": "passed",
+      "parameters": 44651738
+    }
+  }
+}
+
+Exit: 0; elapsed_seconds: 9.507
+Result/analysis: PASS; command completed successfully.

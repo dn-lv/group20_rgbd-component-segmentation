@@ -1,0 +1,23 @@
+Purpose: Resolve full train/val paths and training initialization without training or CUDA.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python tools/run.py train --model baseline --data-root /data/lvdn/segmentation/data-seq --work-dir /data/lvdn/segmentation/submission_package_final_20261105/results/verification/dryrun_baseline --dry-run
+Started: 2026-11-05T19:48:18.409181
+Purpose: Train on annotations/train.json, select checkpoint on complete val only.
+Command: /home/lvdn/miniconda3/envs/seq/bin/python tools/run.py train --model baseline --data-root /data/lvdn/segmentation/data-seq --work-dir /data/lvdn/segmentation/submission_package_final_20261105/results/verification/dryrun_baseline --dry-run
+Started at: 2026-11-05T19:48:18.457190+08:00
+Log: /data/lvdn/segmentation/submission_package_final_20261105/results/verification/dryrun_baseline/command_20261105_194818_457060.log
+CPU selected; threads=2
+Model: baseline; checkpoint: /data/lvdn/segmentation/submission_package_final_20261105/weights/baseline_init.pth; data root: /data/lvdn/segmentation/data-seq
+{
+  "action": "train",
+  "model": "baseline",
+  "dry_run": true,
+  "config": "/data/lvdn/segmentation/submission_package_final_20261105/results/verification/dryrun_baseline/resolved_config.py",
+  "checkpoint": "/data/lvdn/segmentation/submission_package_final_20261105/weights/baseline_init.pth",
+  "train_annotations": "/data/lvdn/segmentation/data-seq/annotations/train.json",
+  "val_annotations": "/data/lvdn/segmentation/data-seq/annotations/val.json",
+  "images": null
+}
+Result: succeeded; elapsed=4.885s
+
+Exit: 0; elapsed_seconds: 5.281
+Result/analysis: PASS; command completed successfully.

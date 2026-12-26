@@ -1,0 +1,29 @@
+{
+  "images": 2,
+  "repetitions": 1,
+  "instances": 37,
+  "measured_calls": 2,
+  "total_prediction_calls": 2,
+  "warmup_calls": 0,
+  "mean_inference_seconds": 0.47140734699496534,
+  "median_inference_seconds": 0.47140734699496534,
+  "inference_images_per_second": 2.121307625718188,
+  "end_to_end_seconds": 1.112873217993183,
+  "end_to_end_images_per_second": 1.7971499068029968,
+  "output": [
+    "/data/lvdn/segmentation/submission_package_final_20261105/results/verification/relocated_improved.csv"
+  ],
+  "timing_scope": "RGB/depth image loading + preprocessing + FP32 model + postprocessing; excludes RLE/CSV",
+  "end_to_end_scope": "all measured export calls including loading, model, RLE, CSV writing and atomic rename; excludes model loading and benchmark warmup",
+  "device": "NVIDIA GeForce RTX 4090",
+  "physical_gpu": 0,
+  "parameters": 44651738,
+  "peak_allocated_gpu_bytes": 4921008128,
+  "action": "predict",
+  "model": "improved",
+  "checkpoint": "/tmp/mask2former_release_relocation_20261105/weights/improved_rgbd.pth",
+  "checkpoint_bytes": 189081832,
+  "metadata": "/tmp/mask2former_release_relocation_20261105/examples/test_images.json",
+  "partial": false,
+  "score_threshold": 0.05
+}
