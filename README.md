@@ -56,13 +56,4 @@ python tools/run.py evaluate --model baseline --data-root /path/to/data-seq --gp
 python tools/run.py evaluate --model improved --data-root /path/to/data-seq --gpu 0 --work-dir outputs/improved_val
 ```
 
-Demo 入口为 [reports/visualizations/index.html](reports/visualizations/index.html)。展示采用 score≥0.5、mask IoU≥0.5 的一对一匹配；样例 TP/FP/召回不是 COCO AP。
 
-## 提交与复现
-
-- 最终改进版：[`predictions/submission.csv`](predictions/submission.csv)，2,112 张图、95,387 个预测实例。
-- 原 RGB-D 基线：[`predictions/baseline_rgbd.csv`](predictions/baseline_rgbd.csv)，2,112 张图、90,979 个预测实例。
-- 训练复现：[`docs/reproducibility.md`](docs/reproducibility.md)，包含 nohup、进度查看、完整评估和 test 导出命令。
-- 方法与边界：[`docs/model_card.md`](docs/model_card.md)；数据与 CSV：[`docs/data_contract.md`](docs/data_contract.md)。
-
-训练入口从对应 `*_init.pth` 开始重做六轮阶段，不自动重做前序训练。改进版每轮验证，选中的是该阶段第 1 轮；基线在第 2、4、6 轮验证，最佳为第 6 轮。原始日志与配置保留真实实验参数，新运行写入独立 `outputs/` 工作目录。
